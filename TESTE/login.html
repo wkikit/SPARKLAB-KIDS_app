@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>SPARKLAB KIDS · Iniciar sessão</title>
+  <meta name="description" content="Entra na tua conta SPARKLAB KIDS." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚡</text></svg>" />
+  <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon-180.png" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <meta name="theme-color" content="#1D6A91" />
+  <meta name="application-name" content="SPARKLAB KIDS" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="SPARKLAB" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="auth.css" />
+</head>
+<body class="auth-page">
+
+  <div class="bubbles" aria-hidden="true">
+    <span></span><span></span><span></span><span></span><span></span><span></span>
+  </div>
+
+  <main class="app-screen">
+    <header class="auth-header">
+      <a class="icon-back" href="index.html" aria-label="Voltar ao início">‹</a>
+      <p class="brand">SPARKLAB KIDS</p>
+    </header>
+
+    <div class="auth-illustration" aria-hidden="true">
+      <svg viewBox="0 0 342 220" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="268" cy="52" r="30" fill="#F2A541" />
+        <path d="M0 128 L54 82 L104 126 L162 66 L226 130 L282 94 L342 136 L342 220 L0 220 Z" fill="#6FB09B" />
+        <path d="M0 158 L60 120 L124 166 L188 112 L254 164 L306 132 L342 158 L342 220 L0 220 Z" fill="#1D6A91" />
+        <path d="M176 28 l-24 44 h22 l-10 38 36-52 h-23 l12-30 z" fill="#FFFFFF" opacity="0.92" />
+      </svg>
+    </div>
+
+    <div class="auth-body">
+      <h1 class="auth-title">Iniciar Sessão</h1>
+      <p class="auth-intro">Bem-vindo de volta, pequeno criador!</p>
+
+      <form id="login-form" novalidate>
+        <div class="field">
+          <label for="login-email">Email ou contacto</label>
+          <input id="login-email" name="contact" type="text" autocomplete="username" inputmode="email" placeholder="O que usaste ao criar conta" required aria-describedby="login-email-error" />
+          <p class="field-error" id="login-email-error" aria-live="polite"></p>
+        </div>
+
+        <div class="field">
+          <label for="login-password">Palavra-passe</label>
+          <input id="login-password" name="password" type="password" autocomplete="current-password" placeholder="A tua palavra-passe" required aria-describedby="login-password-error" />
+          <p class="field-error" id="login-password-error" aria-live="polite"></p>
+        </div>
+
+        <button class="btn" type="submit">Iniciar Sessão</button>
+      </form>
+
+      <p class="auth-links">Ainda não tens conta? <a href="registo.html">Criar conta</a></p>
+      <p class="auth-footer-note">Ao continuar, aceitas os Termos e Condições.</p>
+    </div>
+  </main>
+
+  <div class="wave" aria-hidden="true">
+    <svg viewBox="0 0 1440 200" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M0,96 C240,160 480,32 720,64 C960,96 1200,176 1440,112 L1440,200 L0,200 Z" fill="#afc2c9" fill-opacity="0.3"></path>
+      <path d="M0,136 C260,80 520,176 780,144 C1040,112 1240,60 1440,120 L1440,200 L0,200 Z" fill="#ffffff" fill-opacity="0.18"></path>
+    </svg>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+  <script src="auth.js"></script>
+</body>
+</html>
