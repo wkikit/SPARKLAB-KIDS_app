@@ -5,7 +5,7 @@
 
    Como usar (PowerShell, dentro desta pasta):
 
-       node servidor.js
+       node servidor.js 
 
    Depois abre no browser:
 
