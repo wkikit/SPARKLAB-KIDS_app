@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>SPARKLAB KIDS — Sem ligação</title>
+  <meta name="theme-color" content="#0B6FA4" />
+  <meta name="robots" content="noindex" />
+  <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon-180.png" />
+  <style>
+    :root {
+      --azul: #0b6fa4;
+      --azul-escuro: #075a85;
+      --turquesa: #378a82;
+      --texto: #0a3a52;
+      --texto-suave: #4a6572;
+      --fundo: #eaf4f8;
+    }
+    * { box-sizing: border-box; }
+    html, body { height: 100%; margin: 0; }
+    body {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      background: radial-gradient(circle at 50% 0%, #d7ecf5 0%, var(--fundo) 60%);
+      color: var(--texto);
+      font-family: "Nunito", "Segoe UI", system-ui, -apple-system, sans-serif;
+      text-align: center;
+    }
+    .card {
+      width: 100%;
+      max-width: 420px;
+      padding: 40px 28px 34px;
+      border-radius: 28px;
+      background: rgba(255, 255, 255, 0.92);
+      box-shadow: 0 18px 40px rgba(7, 90, 133, 0.18);
+      backdrop-filter: blur(8px);
+    }
+    .icon {
+      display: grid;
+      place-items: center;
+      width: 96px;
+      height: 96px;
+      margin: 0 auto 22px;
+      border-radius: 50%;
+      background: rgba(11, 111, 164, 0.1);
+      font-size: 46px;
+      line-height: 1;
+    }
+    h1 {
+      margin: 0 0 12px;
+      font-size: 1.6rem;
+      color: var(--azul-escuro);
+    }
+    p {
+      margin: 0 0 8px;
+      color: var(--texto-suave);
+      font-size: 1rem;
+      line-height: 1.6;
+    }
+    .actions {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-top: 26px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 14px 22px;
+      border: none;
+      border-radius: 999px;
+      background: var(--turquesa);
+      color: #fff;
+      font: inherit;
+      font-weight: 800;
+      text-decoration: none;
+      cursor: pointer;
+      transition: transform 180ms ease, box-shadow 180ms ease, background 180ms ease;
+      box-shadow: 0 10px 22px rgba(55, 138, 130, 0.32);
+    }
+    .btn:hover { background: #2f7a73; transform: translateY(-2px); }
+    .btn--ghost {
+      background: transparent;
+      color: var(--azul);
+      box-shadow: none;
+      border: 2px solid rgba(11, 111, 164, 0.22);
+    }
+    .btn--ghost:hover { background: rgba(11, 111, 164, 0.07); transform: none; }
+    .status {
+      margin-top: 18px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--turquesa);
+      min-height: 1.2em;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .btn { transition: none; }
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <div class="icon" aria-hidden="true">📡</div>
+    <h1>Sem ligação à internet</h1>
+    <p>Parece que estás offline. O SPARKLAB KIDS precisa de rede para carregar esta página.</p>
+    <p>Verifica o Wi-Fi ou os dados móveis e tenta outra vez.</p>
+
+    <div class="actions">
+      <button class="btn" type="button" id="retry">Tentar novamente</button>
+      <a class="btn btn--ghost" href="./index.html">Voltar ao início</a>
+    </div>
+
+    <p class="status" id="status" role="status" aria-live="polite"></p>
+  </main>
+
+  <script>
+    (function () {
+      "use strict";
+
+      var retry = document.getElementById("retry");
+      var status = document.getElementById("status");
+
+      /* Atualiza o estado assim que a rede voltar */
+      function updateStatus() {
+        if (navigator.onLine && status) {
+          status.textContent = "Ligação restabelecida ✔";
+        }
+      }
+
+      window.addEventListener("online", updateStatus);
+      updateStatus();
+
+      if (retry) {
+        retry.addEventListener("click", function () {
+          if (status) status.textContent = "A tentar ligar…";
+          window.location.reload();
+        });
+      }
+    })();
+  </script>
+</body>
+</html>

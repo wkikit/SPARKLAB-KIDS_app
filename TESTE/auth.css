@@ -207,6 +207,13 @@ body.profile-page {
   letter-spacing: -0.5px;
 }
 
+.landing-logo {
+  display: block;
+  width: min(82%, 340px);
+  height: auto;
+  filter: drop-shadow(0 4px 14px rgba(255, 255, 255, 0.9));
+}
+
 .landing-subtitle {
   margin: 0;
   color: var(--muted);
@@ -372,7 +379,7 @@ body.profile-page {
   text-align: center;
 }
 
-/* ── Perfil e definições ────────────────────────────────────── */
+/* ── Perfil ─────────────────────────────────────────────────── */
 
 .profile-page .page-body {
   display: flex;

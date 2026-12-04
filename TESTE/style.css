@@ -484,6 +484,27 @@ body {
   outline-offset: 3px;
 }
 
+/* Botão flutuante (páginas sem botão próprio) */
+.install-btn--floating {
+  position: fixed;
+  left: 50%;
+  bottom: calc(18px + env(safe-area-inset-bottom, 0px));
+  transform: translateX(-50%);
+  z-index: 60;
+  padding: 12px 24px;
+  font-size: 0.95rem;
+}
+
+.install-btn--floating:hover {
+  transform: translateX(-50%) translateY(-2px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .install-btn--floating {
+    transition: none;
+  }
+}
+
 .ios-hint {
   align-self: center;
   width: 100%;

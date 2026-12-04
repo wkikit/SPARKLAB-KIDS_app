@@ -2,15 +2,127 @@
 <html lang="pt-PT">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta http-equiv="refresh" content="0; url=perfil.html#definicoes" />
-  <link rel="canonical" href="perfil.html#definicoes" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>SPARKLAB KIDS · Definições</title>
-  <script>
-    window.location.replace("perfil.html#definicoes");
-  </script>
+  <meta name="description" content="Personaliza a tua experiência no SPARKLAB KIDS." />
+  <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon-180.png" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <meta name="theme-color" content="#1D6A91" />
+  <meta name="application-name" content="SPARKLAB KIDS" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="SPARKLAB" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="auth.css" />
 </head>
-<body>
-  <p>A abrir as definições no perfil… <a href="perfil.html#definicoes">Continuar</a></p>
+<body class="profile-page">
+
+  <div class="bubbles" aria-hidden="true">
+    <span></span><span></span><span></span><span></span><span></span><span></span>
+  </div>
+
+  <main class="app-screen">
+    <header class="auth-header">
+      <a class="icon-back" href="hub.html" aria-label="Voltar ao menu">‹</a>
+      <p class="brand">SPARKLAB KIDS</p>
+    </header>
+
+    <div class="page-body profile-body">
+      <section class="profile-settings" id="definicoes" aria-labelledby="definicoes-titulo">
+        <div class="page-heading">
+          <h2 class="profile-section-title" id="definicoes-titulo">Definições</h2>
+          <p class="profile-section-intro">Personaliza a tua experiência no SPARKLAB KIDS.</p>
+        </div>
+
+        <div class="settings-grid">
+          <section class="settings-group" aria-labelledby="preferencias-titulo">
+            <h3 class="settings-title" id="preferencias-titulo">Preferências</h3>
+
+            <label class="settings-row">
+              <span class="settings-icon" aria-hidden="true">🔔</span>
+              <span class="settings-text">
+                <span class="settings-label">Notificações</span>
+                <span class="settings-desc">Novidades e lembretes</span>
+              </span>
+              <input class="switch" id="set-notifications" type="checkbox" data-setting="notifications" />
+            </label>
+
+            <label class="settings-row">
+              <span class="settings-icon" aria-hidden="true">🔊</span>
+              <span class="settings-text">
+                <span class="settings-label">Sons</span>
+                <span class="settings-desc">Efeitos sonoros na app</span>
+              </span>
+              <input class="switch" id="set-sounds" type="checkbox" data-setting="sounds" />
+            </label>
+
+            <label class="settings-row">
+              <span class="settings-icon" aria-hidden="true">🎈</span>
+              <span class="settings-text">
+                <span class="settings-label">Reduzir animações</span>
+                <span class="settings-desc">Menos movimento no ecrã</span>
+              </span>
+              <input class="switch" id="set-reduce-motion" type="checkbox" data-setting="reduceMotion" />
+            </label>
+          </section>
+
+          <section class="settings-group" aria-labelledby="idioma-titulo">
+            <h3 class="settings-title" id="idioma-titulo">Idioma</h3>
+
+            <div class="settings-row settings-row--static">
+              <span class="settings-icon" aria-hidden="true">🌍</span>
+              <span class="settings-text">
+                <span class="settings-label">Idioma da app</span>
+                <span class="settings-desc">Escolhe o idioma que preferes</span>
+              </span>
+            </div>
+
+            <div class="settings-row settings-row--select">
+              <label class="settings-label" for="set-language">Selecionar idioma</label>
+              <select class="select" id="set-language" data-setting="language">
+                <option value="pt-PT">Português (Portugal)</option>
+                <option value="pt-BR">Português (Brasil)</option>
+                <option value="en-GB">English (United Kingdom)</option>
+                <option value="en-US">English (United States)</option>
+                <option value="es-ES">Español (España)</option>
+                <option value="fr-FR">Français (France)</option>
+                <option value="de-DE">Deutsch (Deutschland)</option>
+                <option value="it-IT">Italiano (Italia)</option>
+              </select>
+            </div>
+          </section>
+
+          <section class="settings-group settings-group--wide" aria-labelledby="sobre-titulo">
+            <h3 class="settings-title" id="sobre-titulo">Sobre</h3>
+
+            <div class="settings-row settings-row--static">
+              <span class="settings-icon" aria-hidden="true">⚡</span>
+              <span class="settings-text">
+                <span class="settings-label">SPARKLAB KIDS</span>
+                <span class="settings-desc">Versão 1.0 · 1.º e 2.º Ciclo</span>
+              </span>
+            </div>
+          </section>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <div class="wave" aria-hidden="true">
+    <svg viewBox="0 0 1440 200" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M0,96 C240,160 480,32 720,64 C960,96 1200,176 1440,112 L1440,200 L0,200 Z" fill="#afc2c9" fill-opacity="0.3"></path>
+      <path d="M0,136 C260,80 520,176 780,144 C1040,112 1240,60 1440,120 L1440,200 L0,200 Z" fill="#ffffff" fill-opacity="0.18"></path>
+    </svg>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+  <script src="auth.js"></script>
 </body>
 </html>

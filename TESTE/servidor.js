@@ -20,7 +20,7 @@ const path = require("path");
 const os = require("os");
 
 const root = __dirname;
-const port = Number(process.argv[2] || 8000);
+const port = Number(process.argv[2] || 8080);
 
 const types = {
   ".html": "text/html; charset=utf-8",

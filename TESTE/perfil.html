@@ -4,8 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>SPARKLAB KIDS · Perfil</title>
-  <meta name="description" content="Consulta os dados da tua conta e personaliza a app SPARKLAB KIDS." />
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚡</text></svg>" />
+  <meta name="description" content="Consulta os dados da tua conta na app SPARKLAB KIDS." />
   <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png" />
   <link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon-180.png" />
   <link rel="manifest" href="manifest.webmanifest" />
@@ -61,89 +60,10 @@
         </section>
 
         <div class="profile-actions">
-          <a class="btn" href="#definicoes">Ir para definições</a>
           <a class="btn btn--ghost" id="profile-login" href="login.html" hidden>Iniciar sessão</a>
           <button class="btn btn--danger" id="logout-btn" type="button" data-requires-session>Terminar sessão</button>
         </div>
       </div>
-
-      <section class="profile-settings" id="definicoes" aria-labelledby="definicoes-titulo">
-        <div class="page-heading">
-          <h2 class="profile-section-title" id="definicoes-titulo">Definições</h2>
-          <p class="profile-section-intro">Personaliza a tua experiência no SPARKLAB KIDS.</p>
-        </div>
-
-        <div class="settings-grid">
-          <section class="settings-group" aria-labelledby="preferencias-titulo">
-            <h3 class="settings-title" id="preferencias-titulo">Preferências</h3>
-
-            <label class="settings-row">
-              <span class="settings-icon" aria-hidden="true">🔔</span>
-              <span class="settings-text">
-                <span class="settings-label">Notificações</span>
-                <span class="settings-desc">Novidades e lembretes</span>
-              </span>
-              <input class="switch" id="set-notifications" type="checkbox" data-setting="notifications" />
-            </label>
-
-            <label class="settings-row">
-              <span class="settings-icon" aria-hidden="true">🔊</span>
-              <span class="settings-text">
-                <span class="settings-label">Sons</span>
-                <span class="settings-desc">Efeitos sonoros na app</span>
-              </span>
-              <input class="switch" id="set-sounds" type="checkbox" data-setting="sounds" />
-            </label>
-
-            <label class="settings-row">
-              <span class="settings-icon" aria-hidden="true">🎈</span>
-              <span class="settings-text">
-                <span class="settings-label">Reduzir animações</span>
-                <span class="settings-desc">Menos movimento no ecrã</span>
-              </span>
-              <input class="switch" id="set-reduce-motion" type="checkbox" data-setting="reduceMotion" />
-            </label>
-          </section>
-
-          <section class="settings-group" aria-labelledby="idioma-titulo">
-            <h3 class="settings-title" id="idioma-titulo">Idioma</h3>
-
-            <div class="settings-row settings-row--static">
-              <span class="settings-icon" aria-hidden="true">🌍</span>
-              <span class="settings-text">
-                <span class="settings-label">Idioma da app</span>
-                <span class="settings-desc">Escolhe o idioma que preferes</span>
-              </span>
-            </div>
-
-            <div class="settings-row settings-row--select">
-              <label class="settings-label" for="set-language">Selecionar idioma</label>
-              <select class="select" id="set-language" data-setting="language">
-                <option value="pt-PT">Português (Portugal)</option>
-                <option value="pt-BR">Português (Brasil)</option>
-                <option value="en-GB">English (United Kingdom)</option>
-                <option value="en-US">English (United States)</option>
-                <option value="es-ES">Español (España)</option>
-                <option value="fr-FR">Français (France)</option>
-                <option value="de-DE">Deutsch (Deutschland)</option>
-                <option value="it-IT">Italiano (Italia)</option>
-              </select>
-            </div>
-          </section>
-
-          <section class="settings-group settings-group--wide" aria-labelledby="sobre-titulo">
-            <h3 class="settings-title" id="sobre-titulo">Sobre</h3>
-
-            <div class="settings-row settings-row--static">
-              <span class="settings-icon" aria-hidden="true">⚡</span>
-              <span class="settings-text">
-                <span class="settings-label">SPARKLAB KIDS</span>
-                <span class="settings-desc">Versão 1.0 · 1.º e 2.º Ciclo</span>
-              </span>
-            </div>
-          </section>
-        </div>
-      </section>
     </div>
   </main>
 

@@ -1,4 +1,5 @@
 {
+  "id": "./",
   "name": "SPARKLAB KIDS",
   "short_name": "SPARKLAB",
   "description": "Aprende, explora e cria com tecnologia. Tutoriais, componentes, APP e manual de instruções.",
@@ -7,9 +8,12 @@
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "portrait-primary",
   "background_color": "#EAF4F8",
   "theme_color": "#0B6FA4",
   "categories": ["education", "kids", "utilities"],
+  "prefer_related_applications": false,
   "icons": [
     {
       "src": "icons/icon-192.png",
@@ -34,27 +38,32 @@
     {
       "name": "Tutoriais",
       "short_name": "Tutoriais",
-      "url": "./tutoriais.html"
+      "url": "./tutoriais.html",
+      "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }]
     },
     {
       "name": "Componentes",
       "short_name": "Componentes",
-      "url": "./componentes.html"
+      "url": "./componentes.html",
+      "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }]
     },
     {
       "name": "Manual de Instruções",
       "short_name": "Manual",
-      "url": "./manual.html"
+      "url": "./manual.html",
+      "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }]
     },
     {
       "name": "Perfil",
       "short_name": "Perfil",
-      "url": "./perfil.html"
+      "url": "./perfil.html",
+      "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }]
     },
     {
       "name": "Definições",
       "short_name": "Definições",
-      "url": "./perfil.html#definicoes"
+      "url": "./definicoes.html",
+      "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }]
     }
   ]
 }
